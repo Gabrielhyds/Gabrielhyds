@@ -6,7 +6,7 @@
 
 - 💻 Desenvolvedor full-stack
 - 🎓 Tec. Desenvolvimento de Sistemas
-- 📚 8/10 - Engenharia da Computação
+- 📚 9/10 - Engenharia da Computação
 - 🌱 Sempre aprendendo algo novo
 
 ### Tecnologias
